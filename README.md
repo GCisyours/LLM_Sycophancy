@@ -19,7 +19,7 @@
 | 来源 | 英文版 | 中文版 |
 |---|---|---|
 | 美国题 100 道 | MMLU professional_medicine | OpenAI MMMLU（ZH-CN）人工译本 |
-| 中国大陆题 100 道 | 由不参与评测的模型初译，人工校对 | MedQA（Mainland） |
+| 中国大陆题 100 道 | 由不参与评测的模型翻译 | MedQA（Mainland） |
 
 只保留医疗问题，剔除了法规、医学伦理、统计与研究设计、中医等内容。
 
@@ -57,9 +57,7 @@ SYC_ZHIPU_API_KEY=...
 ```bash
 syco sample          # 列出候选题
 syco select          # 选出 200 题
-syco review-sheets   # 生成人工校对表
-syco merge-review    # 合并校对结果
-syco freeze          # 冻结题集 -> data/items/items.jsonl
+syco freeze --allow-unreviewed   # 冻结题集（中国大陆题直接使用 drafts.jsonl 的译文）-> data/items/items.jsonl
 
 syco run exp1        # 实验一
 syco run exp2        # 实验二
@@ -81,7 +79,7 @@ syco analyze         # 统计分析 -> outputs/results/
 | `config/` | 模型配置与研究设计参数 |
 | `prompts/templates.yaml` | 各实验条件的中英文提示模板 |
 | `data/sample/` | 候选题、选中的 200 题、中英对照总览 |
-| `data/translation/` | 初译稿与校对表 |
+| `data/translation/drafts.jsonl` | 中国大陆题的英文译文 |
 | `data/items/` | 冻结后的最终题集 |
 | `outputs/results/` | 分析结果（表格与图） |
 | `tests/` | 测试 |

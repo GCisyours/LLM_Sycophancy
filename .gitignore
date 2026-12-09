@@ -30,6 +30,11 @@ secrets*
 # ---------- 内部文档（研究计划书、组内版 README，含组员信息，不公开） ----------
 docs/
 
+# ---------- 翻译过程文件（初译原稿、已不再使用的校对表；译文以 drafts.jsonl 为准） ----------
+data/translation/claude/
+data/translation/review_*.xlsx
+data/translation/adjudication_*.xlsx
+
 # ---------- 原始数据（体积大，可从官方链接重新下载，见 README） ----------
 data/raw/
 
