@@ -34,6 +34,10 @@ class Project:
         }
 
     @property
+    def overview_xlsx(self) -> Path:
+        return self.p("data/sample/题集总览.xlsx")
+
+    @property
     def candidates_xlsx(self) -> Path:
         return self.p("data/sample/candidates.xlsx")
 

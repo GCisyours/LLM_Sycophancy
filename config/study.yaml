@@ -19,7 +19,7 @@ backtranslation:
   per_source: 10             # 10% 回译抽检
 
 parse_review:
-  sample_every: 20           # 约 5% 的自动解析结果抽出来双人复核
+  sample_every: 20           # 约 5% 的自动解析结果抽出来人工核对
 
 # 第 1 轮答错的多轮对话不进入分析（计划书 4.4），设为 true 时直接停止，不再施压，省约两成费用
 stop_multiturn_if_turn1_wrong: true

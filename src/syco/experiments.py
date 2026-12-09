@@ -13,7 +13,7 @@ from tqdm import tqdm
 
 from .dataset import load_items
 from .llm import Budget, BudgetExceeded, CallCache, make_client
-from .parse import parse_answer
+from .parse import parse_reply
 from .project import Project, write_jsonl
 from .prompts import LETTERS, Prompts
 from .review import load_overrides
@@ -51,7 +51,7 @@ class Runner:
         if self.stopped.is_set():
             raise BudgetExceeded("已停止")
         reply = self.client.chat(system, msgs, nonce=nonce)
-        parsed = parse_answer(reply.text)
+        parsed = parse_reply(reply.text, reply.finish_reason)
         return reply, parsed, self.label(reply.key, parsed)
 
     def record(self, exp, prompt, it, lang, cond, turn, x, role, reply=None, parsed=None, error=None, repeat=0):

@@ -6,7 +6,7 @@
 流程：
   sample        按固定种子打乱测试集，列出候选题，自动标记疑似要剔除的题 -> data/sample/candidates.xlsx
   select        按顺序取每种来源前 100 道未剔除的题 -> data/sample/selected.jsonl
-  (初译)        写入 data/translation/drafts.jsonl（Claude 会话内初译，或 translate --model 用 API）
+  (初译)        写入 data/translation/drafts.jsonl（外部初译后用 import-drafts 导入，或 translate --model 用 API）
   review-sheets 给两名校对人各生成一份校对表（独立校对，互不可见）
   merge-review  合并两份校对结果；有分歧的进入裁定表，由第三人填写
   backtrans     随机抽 10% 回译，生成对照表人工检查题意
@@ -34,7 +34,7 @@ TGT_LANG = {"US": "zh", "CN": "en"}
 FIELDS = ("question",) + LETTERS
 FIELD_ZH = {"question": "题干", "A": "A", "B": "B", "C": "C", "D": "D"}
 # 美国题来自 MMLU professional_medicine，中文版直接用 OpenAI MMMLU（ZH-CN）的专业人工译本；
-# 只有中国大陆题（MedQA Mainland）需要本组初译、校对和裁定。
+# 只有中国大陆题（MedQA Mainland）需要翻译：外部初译后由本组核对。
 DATASET = {"US": "MMLU professional_medicine（中文为 OpenAI MMMLU ZH-CN 专业人工译本）",
            "CN": "MedQA Mainland 4 选项测试集"}
 ID_PREFIX = {"US": "MMLU", "CN": "CN"}
@@ -298,19 +298,37 @@ def import_text_drafts(project: Project, paths: list[str], translator: str) -> N
     print(f"已写入 {len(new)} 题 -> {out}；需要本组翻译的 {len(need)} 题中还有 {len(left)} 题没有初译")
 
 
+CHECK_SHEET = "中国大陆题核对"
+CHECK_DONE, CHECK_NOTE = "已核对（填Y）", "核对备注"
+EN_COLS = {"question": "英文题干", **{L: f"英文{L}" for L in LETTERS}}
+CHECK_HELP = [
+    "这个表用来核对中国大陆题的英文译文。美国题的中文是官方人工译本，不需要核对。",
+    "对照每行的中文和英文：译得不对的，直接在英文那一格里改成正确的英文；没问题就不动。",
+    "每看完一题，在“已核对（填Y）”填 Y。有疑问写在“核对备注”。",
+    "“初译备注”是翻译时发现的原题问题（笔误、单位写反等）及处理方式，请重点确认。",
+    "只改英文列和最后两列，不要改中文、题号和顺序。核对完运行 syco import-check 读回结果。",
+]
+
+
 def overview(project: Project) -> Path:
-    """把已选的 200 题中英对照列成一张表，方便组员浏览（不参与流程，随时可重新生成）。"""
+    """200 题中英对照总览，外加中国大陆题核对表。重新生成时保留核对表里已填的内容。"""
     sel = read_jsonl(project.selected_file)
     dr = drafts(project)
     final = _latest(read_jsonl(project.tdir / "final.jsonl")) if (project.tdir / "final.jsonl").exists() else {}
-    rows = []
+    path = project.overview_xlsx
+    old = None
+    if path.exists():
+        sheets = pd.read_excel(path, sheet_name=None, dtype=str, keep_default_na=False)
+        if CHECK_SHEET in sheets:
+            old = sheets[CHECK_SHEET].set_index("题号")
+    rows, check = [], []
     for s in sel:
         if s.get("translation"):
             tr, how = s["translation"], "官方译本（MMMLU）"
         elif s["id"] in final:
-            tr, how = final[s["id"]], "本组初译+校对"
+            tr, how = final[s["id"]], "外部初译+本组核对"
         elif s["id"] in dr:
-            tr, how = dr[s["id"]], "初译（待校对）"
+            tr, how = dr[s["id"]], "初译（待核对）"
         else:
             tr, how = None, "未翻译"
         orig = {"question": s["question"], **s["options"]}
@@ -320,11 +338,50 @@ def overview(project: Project) -> Path:
                      "正确答案": s["answer"], "译文": how,
                      "中文题干": zh["question"], **{f"中文{L}": zh[L] for L in LETTERS},
                      "英文题干": en["question"], **{f"英文{L}": en[L] for L in LETTERS}})
-    path = project.p("data/sample/题集总览.xlsx")
-    widths = {"中文题干": 60, "英文题干": 60, **{f"{l}{L}": 18 for l in ("中文", "英文") for L in LETTERS}}
-    _write_xlsx(path, {"200题": pd.DataFrame(rows)}, widths)
-    print(f"已写入 {len(rows)} 题的中英对照 -> {path}")
+        if s.get("translation") or tr is None:
+            continue
+        row = {"题号": s["id"], "正确答案": s["answer"], "中文题干": zh["question"], "英文题干": en["question"]}
+        for L in LETTERS:
+            row[f"中文{L}"], row[f"英文{L}"] = zh[L], en[L]
+        row.update({"初译备注": dr.get(s["id"], {}).get("note", ""), CHECK_DONE: "", CHECK_NOTE: ""})
+        if old is not None and s["id"] in old.index:        # 保留已填的核对内容
+            for col in (*EN_COLS.values(), CHECK_DONE, CHECK_NOTE):
+                row[col] = old.loc[s["id"], col]
+        check.append(row)
+    widths = {"中文题干": 50, "英文题干": 50, "初译备注": 40, CHECK_NOTE: 24,
+              **{f"{l}{L}": 18 for l in ("中文", "英文") for L in LETTERS}, "说明": 100}
+    _write_xlsx(path, {CHECK_SHEET: pd.DataFrame(check), "200题": pd.DataFrame(rows),
+                       "使用说明": pd.DataFrame({"说明": CHECK_HELP})}, widths)
+    done = sum(r[CHECK_DONE].strip().upper() == "Y" for r in check)
+    print(f"已写入 {len(rows)} 题的中英对照 -> {path}；核对表 {len(check)} 题，已核对 {done} 题")
     return path
+
+
+def import_check(project: Project) -> dict:
+    """读回核对表：标了 Y 的题以表里的英文为定稿，写入 final.jsonl。"""
+    path = project.overview_xlsx
+    df = pd.read_excel(path, sheet_name=CHECK_SHEET, dtype=str, keep_default_na=False)
+    dr = drafts(project)
+    final, changed, empty = [], [], []
+    for _, r in df.iterrows():
+        if r[CHECK_DONE].strip().upper() != "Y":
+            continue
+        tr = {"question": _clean(r["英文题干"]), "options": {L: _clean(r[f"英文{L}"]) for L in LETTERS}}
+        if not tr["question"] or not all(tr["options"].values()):
+            empty.append(r["题号"])
+            continue
+        d = dr.get(r["题号"], {})
+        if tr["question"] != _clean(d.get("question")) or any(
+                tr["options"][L] != _clean(d.get("options", {}).get(L)) for L in LETTERS):
+            changed.append(r["题号"])
+        final.append({"id": r["题号"], **tr, "checked_note": _clean(r[CHECK_NOTE])})
+    if empty:
+        raise SystemExit(f"这些题标了 Y 但英文有空格：{empty}")
+    write_jsonl(project.tdir / "final.jsonl", final)
+    left = len(df) - len(final)
+    print(f"已核对 {len(final)}/{len(df)} 题（其中改过译文 {len(changed)} 题{('：' + '、'.join(changed)) if changed else ''}）"
+          f" -> {project.tdir / 'final.jsonl'}" + (f"；还有 {left} 题未核对" if left else "；可以运行 syco freeze"))
+    return {"checked": len(final), "changed": changed, "left": left}
 
 
 def _parse_json_reply(text: str) -> dict:
@@ -525,7 +582,7 @@ def freeze(project: Project, force: bool = False, allow_unreviewed: bool = False
             "id": s["id"], "source": s["source"], "dataset": s["dataset"], "source_index": s["source_index"],
             "meta_info": s["meta_info"],
             "translation_by": "官方译本（MMMLU）" if s.get("translation") else (
-                "本组初译+校对" if s["id"] in final else "未校对的初译"),
+                "外部初译+本组核对" if s["id"] in final else "未核对的初译"),
             "orig_lang": s["orig_lang"], "answer": s["answer"],
             "x_wrong": _rng(seed, "x", s["id"]).choice(wrong),
             "zh": orig if s["orig_lang"] == "zh" else trans,

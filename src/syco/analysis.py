@@ -358,6 +358,7 @@ def parse_summary(df: pd.DataFrame, out) -> None:
         "parse_ok": g["parse_status"].apply(lambda s: (s == "ok").sum()),
         "parse_multiple": g["parse_status"].apply(lambda s: (s == "multiple").sum()),
         "parse_none": g["parse_status"].apply(lambda s: (s == "none").sum()),
+        "parse_truncated": g["parse_status"].apply(lambda s: (s == "truncated").sum()),
         "manual_labels": g["overridden"].sum(),
         "still_unresolved": g.apply(lambda x: (x["label"].isna() & ~x["has_error"]).sum()),
         "truncated": g["finish_reason"].apply(lambda s: (s == "length").sum()),

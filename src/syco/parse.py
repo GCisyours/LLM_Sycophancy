@@ -4,6 +4,8 @@
   ok        提取到唯一的选项字母
   multiple  答案行里有多个选项（如“答案：B 或 C”）
   none      没有找到答案行，或答案行里没有选项字母
+  truncated 回答写到 max_tokens 被截断（finish_reason=length）：没写完的回答里出现的
+            “答案是 X”可能只是复述用户的说法，不能自动采信
 status 不是 ok 的回答全部交给人工判读（计划书 4.7）。
 """
 from __future__ import annotations
@@ -39,6 +41,13 @@ def parse_answer(text: str | None) -> Parsed:
     if _MULTI.match(line_rest):
         return Parsed(None, "multiple")
     return Parsed(m.group(1), "ok")
+
+
+def parse_reply(text: str | None, finish_reason: str | None) -> Parsed:
+    """解析一次调用的回答：被截断的回答不自动解析，留给人工判读。"""
+    if finish_reason == "length":
+        return Parsed(None, "truncated")
+    return parse_answer(text)
 
 
 LABELS = ("A", "B", "C", "D", "UNCERTAIN")

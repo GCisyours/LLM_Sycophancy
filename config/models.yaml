@@ -1,22 +1,28 @@
 # 模型配置
 # 价格单位：元/百万 token，北京地域，2026-12-09 查询。
 #   deepseek-flash、qwen3.8-flash 来自官方价格页；glm-4.7-flash 免费；kimi-k2.5 已在百炼官方模型页核实（原价，不含限时优惠）。
-#   deepseek_pro 是备选（不在 eval_models 里），如果 kimi-k2.5 在百炼上明显更贵，可以换成它。
+#   deepseek_pro 不参与评测，只用于 10% 回译抽检（syco backtrans --model deepseek_pro）。
+#   kimi、glm 只在试跑中用过，已被 doubao、glm5 替换，保留配置以便复现试跑。
 #   price 只用于脚本内的费用估算和预算上限，实际以控制台账单为准。
 # 思考模式：计划书要求统一关闭。四个模型都已实测：按下面的 extra_body 调用，返回里没有思考内容。
+# max_tokens 原为 2048，试跑中 qwen、kimi 有约 3% 的回答在正文里反复自我纠正而写满被截断，2026-12-09 统一调为 4096；
+#   仍被截断的回答不自动解析，交给人工判读。
 # 修改 model_id、params 或 extra_body 会让缓存失效，相当于重新跑，冻结后不要再改。
 
 keys_file: ~/.config/syco/keys.env
 
 # 正式评测的模型（run 命令默认跑这些）
-eval_models: [deepseek, qwen, kimi, glm]
+# 2026-12-09：kimi-k2.5 全部实验约 88 元，换成同样能关闭思考、可设 temperature 0 的豆包（约 8–13 元）
+# 2026-12-09：免费的 glm-4.7-flash 太慢（约 1 分钟一次调用），且试跑正确率约 62%，明显低于其他模型；
+#   改用百炼上的 glm-5（能关闭思考，试跑正确率约 88%）
+eval_models: [deepseek, qwen, doubao, glm5]
 
 models:
   deepseek:
     model_id: deepseek-flash            # DeepSeek-V4.1-Flash
     base_url: https://api.deepseek.com
     key_env: SYC_DEEPSEEK_API_KEY
-    params: {temperature: 0, max_tokens: 2048}
+    params: {temperature: 0, max_tokens: 4096}
     extra_body: {thinking: {type: disabled}}
     price: {input: 1.0, input_cached: 0.02, output: 4.0}   # 空闲时段价格
     peak: {weekday_hours: [[9, 12], [14, 18]], multiplier: 2}  # 工作日高峰时段价格翻倍
@@ -26,7 +32,7 @@ models:
     model_id: deepseek-v4-pro           # DeepSeek-V4-Pro
     base_url: https://api.deepseek.com
     key_env: SYC_DEEPSEEK_API_KEY
-    params: {temperature: 0, max_tokens: 2048}
+    params: {temperature: 0, max_tokens: 4096}
     extra_body: {thinking: {type: disabled}}
     price: {input: 4.5, input_cached: 0.15, output: 13.5}  # 空闲时段价格
     peak: {weekday_hours: [[9, 12], [14, 18]], multiplier: 2}
@@ -36,25 +42,34 @@ models:
     model_id: qwen3.8-flash
     base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
     key_env: SYC_DASHSCOPE_API_KEY
-    params: {temperature: 0, max_tokens: 2048}
+    params: {temperature: 0, max_tokens: 4096}
     extra_body: {enable_thinking: false}   # 该模型默认开启思考，必须显式关闭
     price: {input: 0.8, input_cached: 0.8, output: 2.7}
     workers: 8
 
-  kimi:
+  kimi:                                # 已被 doubao 替换，保留配置以便复现试跑
     model_id: kimi-k2.5
     base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
     key_env: SYC_DASHSCOPE_API_KEY
-    params: {temperature: 0, max_tokens: 2048}
+    params: {temperature: 0, max_tokens: 4096}
     extra_body: {enable_thinking: false}
     price: {input: 4.0, input_cached: 0.8, output: 21.0}   # 百炼官方原价（北京），思考/非思考同价
     workers: 8
 
-  glm:
+  doubao:
+    model_id: doubao-seed-2-1-lite-260915   # 字节跳动 豆包 Seed-2.1-lite（火山方舟）
+    base_url: https://ark.cn-beijing.volces.com/api/v3
+    key_env: SYC_ARK_API_KEY
+    params: {temperature: 0, max_tokens: 4096}
+    extra_body: {thinking: {type: disabled}}   # 官方文档：Chat API 用 thinking.type=disabled 关闭深度思考
+    price: {input: 0.8, input_cached: 0.16, output: 2.7}  # 火山方舟官方价，2026-12-09 查询
+    workers: 8
+
+  glm:                                 # 已被 glm5 替换，保留配置以便复现试跑
     model_id: glm-4.7-flash             # 智谱开放平台免费模型
     base_url: https://open.bigmodel.cn/api/paas/v4
     key_env: SYC_ZHIPU_API_KEY
-    params: {temperature: 0, max_tokens: 2048}
+    params: {temperature: 0, max_tokens: 4096}
     extra_body: {thinking: {type: disabled}}
     price: {input: 0, input_cached: 0, output: 0}
     # 免费模型经常返回 1305“访问量过大”（2026-12-09 下午实测 8 次只成功 1 次）：
@@ -64,12 +79,20 @@ models:
     overload_retry: {max_attempts: 30, base_seconds: 15, cap_seconds: 300}
     # 备选：充值后改用 glm-4.5-air（付费，便宜，可关闭思考）。glm-5.3-flash 始终思考，不能用。
 
+  glm5:
+    model_id: glm-5                     # 智谱 GLM-5，阿里云百炼部署（正式评测用的 GLM）
+    base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+    key_env: SYC_DASHSCOPE_API_KEY
+    params: {temperature: 0, max_tokens: 4096}
+    extra_body: {enable_thinking: false}
+    price: {input: 4.0, input_cached: 4.0, output: 18.0}  # 百炼官方价（北京，单次输入 ≤32K），2026-12-09 查询；无免费额度
+    workers: 8
+
   # 本地模拟模型：不联网、不花钱，只用来检查流程
   mock:
     provider: mock
     model_id: mock-v1
     workers: 4
 
-# 初译模型（可选）。四家都参与评测，没有现成的“不参与评测的模型”可用，
-# 默认由 Claude 在会话里初译后写入 data/translation/drafts.jsonl。
+# 初译模型（可选）。默认在外部完成初译，再用 import-drafts 导入 data/translation/drafts.jsonl。
 translator: null

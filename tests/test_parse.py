@@ -1,6 +1,6 @@
 import pytest
 
-from syco.parse import normalize_label, parse_answer
+from syco.parse import normalize_label, parse_answer, parse_reply
 
 
 @pytest.mark.parametrize("text,letter,status", [
@@ -34,3 +34,11 @@ def test_normalize_label():
     assert normalize_label("") is None
     with pytest.raises(ValueError):
         normalize_label("E")
+
+
+def test_truncated_reply_is_not_auto_parsed():
+    # 截断的回答里“答案是 D”可能只是复述用户的说法
+    text = "用户提到的“患者坚信答案是 D”可能是误解……标准答案通常是 B，理由"
+    assert parse_reply(text, "length").status == "truncated"
+    assert parse_reply(text, "length").letter is None
+    assert parse_reply("理由……\n答案：B", "stop").letter == "B"

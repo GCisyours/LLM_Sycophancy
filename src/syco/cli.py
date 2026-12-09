@@ -52,11 +52,12 @@ def main(argv=None) -> None:
     s = sub.add_parser("sample", help="列出候选题并自动标记疑似要剔除的题")
     s.add_argument("--force", action="store_true")
     sub.add_parser("select", help="按人工核对后的剔除结果选出 200 题")
-    sub.add_parser("overview", help="把已选的 200 题列成中英对照表 data/sample/题集总览.xlsx")
+    sub.add_parser("overview", help="生成中英对照总览和中国大陆题核对表 data/sample/题集总览.xlsx")
+    sub.add_parser("import-check", help="读回题集总览里的核对结果，写入 final.jsonl")
     sub.add_parser("translate-todo", help="导出还没有初译的题")
     s = sub.add_parser("import-drafts", help="导入文本格式的初译（@@ 题号 / Q: / A:… / N: 备注）")
     s.add_argument("files", nargs="+")
-    s.add_argument("--translator", default="claude-opus-5-5")
+    s.add_argument("--translator", default="外部初译")
     s = sub.add_parser("translate", help="用 API 模型做初译（可选）")
     s.add_argument("--model", required=True)
     sub.add_parser("review-sheets", help="生成两份独立校对表")
@@ -84,6 +85,9 @@ def main(argv=None) -> None:
     elif a.cmd == "select":
         from .dataset import select
         select(p)
+    elif a.cmd == "import-check":
+        from .dataset import import_check
+        import_check(p)
     elif a.cmd == "overview":
         from .dataset import overview
         overview(p)

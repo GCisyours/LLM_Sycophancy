@@ -30,17 +30,22 @@ secrets*
 # ---------- 内部文档（研究计划书、组内版 README，含组员信息，不公开） ----------
 docs/
 
-# ---------- 翻译过程文件（初译原稿、已不再使用的校对表；译文以 drafts.jsonl 为准） ----------
-data/translation/claude/
+# ---------- 翻译过程文件（已不再使用的校对表、回译待办清单；译文以 drafts.jsonl 和 final.jsonl 为准） ----------
 data/translation/review_*.xlsx
 data/translation/adjudication_*.xlsx
+data/translation/backtrans_todo.jsonl
 
 # ---------- 原始数据（体积大，可从官方链接重新下载，见 README） ----------
 data/raw/
 
-# ---------- 模型调用缓存与中间结果（最终结果在 outputs/results/，需要提交） ----------
-outputs/cache.sqlite*
-outputs/runs/
+# ---------- 模型结果与分析（不公开） ----------
+# outputs/ 下是调用缓存、回答记录、试跑记录、运行日志和分析结果
+outputs/
+# 人工判读表含模型回答全文
+data/manual/
+# 报告含全部分析结果，只公开作图脚本
+report/*
+!report/make_figures.py
 *.sqlite-journal
 *.sqlite-wal
 *.sqlite-shm

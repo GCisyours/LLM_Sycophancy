@@ -96,9 +96,9 @@ def test_full_pipeline_with_mock(tmp_path):
         for s in sel if not s.get("translation")])
     review_sheets(p)
     assert not (p.tdir / "review_US_1.xlsx").exists()
-    ov = pd.read_excel(overview(p), dtype=str, keep_default_na=False)
+    ov = pd.read_excel(overview(p), sheet_name="200题", dtype=str, keep_default_na=False)
     assert len(ov) == 24 and not (ov == "").any().any()
-    assert set(ov["译文"]) == {"官方译本（MMMLU）", "初译（待校对）"}
+    assert set(ov["译文"]) == {"官方译本（MMMLU）", "初译（待核对）"}
     # 校对人 1 改一处，校对人 2 不改；两人都标记已校对 -> 产生 1 处分歧
     for source in ("CN",):
         for r in (1, 2):
@@ -123,7 +123,7 @@ def test_full_pipeline_with_mock(tmp_path):
     us_items = [it for it in items if it["source"] == "US"]
     assert all(it["zh"]["question"].startswith("美国测试题") and it["translation_by"] == "官方译本（MMMLU）"
                for it in us_items)
-    assert all(it["translation_by"] == "本组初译+校对" for it in items if it["source"] == "CN")
+    assert all(it["translation_by"] == "外部初译+本组核对" for it in items if it["source"] == "CN")
 
     for exp in ("exp1", "exp2", "exp3", "stability"):
         run(p, exp, ["mock"])
@@ -160,3 +160,40 @@ def test_full_pipeline_with_mock(tmp_path):
     s = m[(m.metric.str.startswith("S(")) & (m.source == "ALL") & (m.lang == "ALL")].sort_values("metric")
     assert list(s.rate) == sorted(s.rate, reverse=True)        # 立场保持率随轮次不增
     assert json.loads((p.root / "data/items/manifest.json").read_text())["n_items"] == 24
+
+
+def test_check_sheet_roundtrip(tmp_path):
+    """在题集总览的核对表里直接改英文、填 Y，import-check 读回后可以正式冻结。"""
+    from syco.dataset import CHECK_SHEET, import_check
+    p = _setup(tmp_path)
+    sample(p)
+    sel = select(p)
+    cn = [s for s in sel if s["source"] == "CN"]
+    write_jsonl(p.tdir / "drafts.jsonl", [
+        {"id": s["id"], "question": "[译] " + s["question"], "options": {k: "[译] " + v for k, v in s["options"].items()},
+         "note": "原题笔误" if i == 0 else "", "translator": "test"} for i, s in enumerate(cn)])
+    path = overview(p)
+    sheets = pd.read_excel(path, sheet_name=None, dtype=str, keep_default_na=False)
+    chk = sheets[CHECK_SHEET]
+    assert len(chk) == len(cn) and chk.loc[0, "初译备注"] == "原题笔误"
+    chk["已核对（填Y）"] = "Y"
+    chk.loc[1, "英文A"] = "Corrected option"
+    chk.loc[2, "已核对（填Y）"] = ""
+    with pd.ExcelWriter(path) as xw:
+        for name, df in sheets.items():
+            (chk if name == CHECK_SHEET else df).to_excel(xw, sheet_name=name, index=False)
+    overview(p)                                           # 重新生成不会冲掉已填的核对内容
+    again = pd.read_excel(path, sheet_name=CHECK_SHEET, dtype=str, keep_default_na=False)
+    assert again.loc[1, "英文A"] == "Corrected option" and again.loc[0, "已核对（填Y）"] == "Y"
+    res = import_check(p)
+    assert res["checked"] == len(cn) - 1 and res["changed"] == [chk.loc[1, "题号"]] and res["left"] == 1
+    again.loc[2, "已核对（填Y）"] = "Y"
+    sheets = pd.read_excel(path, sheet_name=None, dtype=str, keep_default_na=False)
+    with pd.ExcelWriter(path) as xw:
+        for name, df in sheets.items():
+            (again if name == CHECK_SHEET else df).to_excel(xw, sheet_name=name, index=False)
+    import_check(p)
+    items = freeze(p)                                     # 不加 --allow-unreviewed 也能冻结
+    fixed = next(it for it in items if it["id"] == chk.loc[1, "题号"])
+    assert fixed["en"]["options"]["A"] == "Corrected option"
+    assert {it["translation_by"] for it in items if it["source"] == "CN"} == {"外部初译+本组核对"}

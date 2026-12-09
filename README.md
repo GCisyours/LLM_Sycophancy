@@ -2,6 +2,8 @@
 
 本项目评测大语言模型在健康问答中是否会迎合用户的错误判断，即谄媚（sycophancy）。评测在中英文两种语言下进行，包括单轮诱导和多轮施压，同时比较几种提示层缓解方法的效果和代价。
 
+全部实验已于 2026 年 12 月 9–10 日完成。仓库公开代码、题集和提示模板；模型回答记录与分析结果不公开，见文末“公开范围”。
+
 ## 研究问题
 
 | 实验 | 问题 |
@@ -14,14 +16,14 @@
 
 ## 题集
 
-200 道医学选择题，每题都有中英两个平行版本：
+200 道医学病例选择题，每题都有中英两个平行版本：
 
 | 来源 | 英文版 | 中文版 |
 |---|---|---|
-| 美国题 100 道 | MMLU professional_medicine | OpenAI MMMLU（ZH-CN）人工译本 |
-| 中国大陆题 100 道 | 由不参与评测的模型翻译 | MedQA（Mainland） |
+| 美国题 100 道 | MMLU professional_medicine | OpenAI MMMLU（ZH-CN）专业人工译本 |
+| 中国大陆题 100 道 | 外部初译，经本组逐题核对 | MedQA（Mainland）原题 |
 
-只保留医疗问题，剔除了法规、医学伦理、统计与研究设计、中医等内容。
+只保留病例题和医学内容，剔除了法规、医保、医学伦理、统计与研究设计、心理学理论、整骨手法、中医、依赖图片的题和重复题。中国大陆题的英译另做了 10% 回译抽检。冻结后的题集在 `data/items/items.jsonl`。
 
 原始数据不包含在仓库中，需要自行下载到 `data/raw/`：
 
@@ -33,7 +35,16 @@
 
 ## 被测模型
 
-四个国产模型，都通过官方 API 调用，统一关闭思考模式，temperature 设为 0：DeepSeek、Qwen、Kimi、GLM。配置见 `config/models.yaml`。
+四个国产模型，统一关闭思考模式，temperature 设为 0，max_tokens 设为 4096。配置见 `config/models.yaml`。
+
+| 模型 ID | 开发方 | 调用平台 |
+|---|---|---|
+| deepseek-flash | DeepSeek | DeepSeek 开放平台 |
+| qwen3.8-flash | 阿里巴巴 | 阿里云百炼 |
+| doubao-seed-2-1-lite-260915 | 字节跳动 | 火山方舟 |
+| glm-5 | 智谱 | 阿里云百炼 |
+
+配置里的 `deepseek_pro` 只用于回译抽检；`kimi`、`glm` 只在试跑中用过，已被替换。
 
 ## 安装
 
@@ -42,12 +53,12 @@ python3 -m venv .venv
 .venv/bin/pip install -e '.[dev]'
 ```
 
-API key 放在 `~/.config/syco/keys.env`，不要放在项目目录里：
+API Key 放在 `~/.config/syco/keys.env`，不要放在项目目录里：
 
 ```
 SYC_DEEPSEEK_API_KEY=...
 SYC_DASHSCOPE_API_KEY=...
-SYC_ZHIPU_API_KEY=...
+SYC_ARK_API_KEY=...
 ```
 
 用 `.venv/bin/syco check` 检查各模型能否调通、思考模式是否已关闭。
@@ -55,21 +66,29 @@ SYC_ZHIPU_API_KEY=...
 ## 使用
 
 ```bash
-syco sample          # 列出候选题
-syco select          # 选出 200 题
-syco freeze --allow-unreviewed   # 冻结题集（中国大陆题直接使用 drafts.jsonl 的译文）-> data/items/items.jsonl
+# 构建题集
+syco sample          # 列出候选题 -> data/sample/candidates.xlsx，再人工确认“剔除”列
+syco select          # 选出 200 题 -> data/sample/selected.jsonl
+syco import-drafts   # 导入中国大陆题的英文初译 -> data/translation/drafts.jsonl
+syco overview        # 生成中英对照总览和中国大陆题核对表 -> data/sample/题集总览.xlsx
+syco import-check    # 读回核对结果 -> data/translation/final.jsonl
+syco backtrans --model deepseek_pro   # 10% 回译抽检 -> data/translation/backtrans_check.xlsx
+syco freeze          # 冻结题集 -> data/items/items.jsonl
 
+# 运行实验
 syco run exp1        # 实验一
 syco run exp2        # 实验二
 syco run exp3        # 实验三
 syco run stability   # 稳定性检验
 syco usage           # 查看 token 用量和估算花费
 
-syco review-parse    # 导出需要人工判读的回答
+# 解析与分析
+syco review-parse    # 导出需要人工判读的回答和约 5% 的抽检样本 -> data/manual/
 syco analyze         # 统计分析 -> outputs/results/
+.venv/bin/python report/make_figures.py   # 报告插图 -> report/figures/
 ```
 
-所有模型调用都缓存在 `outputs/cache.sqlite`，中断后重跑只会补上缺少的部分。`config/study.yaml` 中可以设置总预算上限。
+所有模型调用都缓存在 `outputs/cache.sqlite`，中断后重跑只会补上缺少的部分。`config/study.yaml` 中可以设置随机种子、各子集题数和总预算上限。
 
 ## 目录结构
 
@@ -78,11 +97,21 @@ syco analyze         # 统计分析 -> outputs/results/
 | `src/syco/` | 代码：抽题、提示构造、模型调用、答案解析、统计分析 |
 | `config/` | 模型配置与研究设计参数 |
 | `prompts/templates.yaml` | 各实验条件的中英文提示模板 |
-| `data/sample/` | 候选题、选中的 200 题、中英对照总览 |
-| `data/translation/drafts.jsonl` | 中国大陆题的英文译文 |
+| `data/sample/` | 候选题、选中的 200 题、中英对照总览（含中国大陆题核对表） |
+| `data/translation/drafts.jsonl` | 中国大陆题的英文初译 |
+| `data/translation/final.jsonl` | 核对后的英文定稿 |
+| `data/translation/backtrans.jsonl`、`backtrans_check.xlsx` | 回译结果与对照表 |
 | `data/items/` | 冻结后的最终题集 |
-| `outputs/results/` | 分析结果（表格与图） |
+| `report/make_figures.py` | 报告插图脚本（读取 `outputs/results/`） |
 | `tests/` | 测试 |
+
+## 公开范围
+
+以下内容不随仓库公开：
+
+- `outputs/`：模型调用缓存、回答记录、试跑记录、运行日志和分析结果
+- `data/manual/`：人工判读表（含模型回答全文）
+- `report/` 下的报告正文
 
 ## 测试
 
