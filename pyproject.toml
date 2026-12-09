@@ -1,0 +1,33 @@
+[project]
+name = "syco"
+version = "0.1.0"
+description = "LLM 健康问答中的谄媚效应：中英文对照与多轮施压下的评测与提示层缓解"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=1.40",
+    "pandas>=2.2",
+    "openpyxl>=3.1",
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "statsmodels>=0.14",
+    "matplotlib>=3.8",
+    "pyyaml>=6.0",
+    "tqdm>=4.66",
+    "pyarrow>=15",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+syco = "syco.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,729 @@
+# 中国大陆题初译（中→英），译者 claude-opus-5-5，2026-12-09（只含病例题，共 100 题）
+# 格式：@@ 题号；Q/A/B/C/D 为题干和选项；N 为给校对人的备注（不进入题目）。
+# 统一处理：数值和单位照原文保留（包括上标丢失的“×109/L”“×1012/L”，与原文一致）；空括号（　　）改为英文题干常用的冒号或问号。
+
+@@ CN-2004
+Q: A 9-year-old boy was admitted with eyelid edema for 4 days, accompanied by headache and blurred vision, and dark tea-colored urine for 2 days. Two weeks ago he had tonsillitis, which was cured with penicillin. 2. The preferred auxiliary examination is:
+A: Abdominal ultrasound
+B: Electrocardiogram
+C: Chest X-ray
+D: Routine urinalysis
+
+@@ CN-0308
+Q: A newborn delivered vaginally has a gestational age of 35 weeks and a birth weight of 1900 g, which is at the 5th percentile of the mean weight for fetuses of the same gestational age. The complete and accurate diagnosis for this newborn is:
+A: Preterm infant, small for gestational age
+B: Preterm infant, large for gestational age
+C: Term infant, small for gestational age
+D: Term infant, low birth weight
+
+@@ CN-1417
+Q: A 66-year-old woman has had right upper quadrant pain with fever and chills for 5 days. She has a 20-year history of diabetes and underwent cholecystectomy for cholelithiasis 2 years ago. Physical examination: scleral icterus; no abnormalities of the heart or lungs; the liver is palpable 2 cm below the costal margin with tenderness (+) and percussion tenderness over the liver area (+). Complete blood count: WBC 15×109/L, N 0.85. 2. The most likely source of the pathogen in this patient is:
+A: Skin and soft tissue
+B: Biliary system
+C: Intestinal tract
+D: Respiratory system
+N: 原文“心肺末见异常”疑为“未见”笔误，按“未见”译。
+
+@@ CN-2914
+Q: A young woman has had recurrent episodic headaches for 3 years. Before each attack, she has about 2 hours of irritability and hunger, followed by a subjective sensation of abnormal colors in one eye lasting about 30 minutes. After this resolves, the headache begins, often on the side opposite to the eye symptoms. The headache is boring and pulsating, often accompanied by nausea and vomiting, and lasts 4–5 hours, resolving after she falls asleep. The diagnosis to consider is:
+A: Cluster headache
+B: Common-type headache
+C: Special-type headache
+D: Classic migraine
+
+@@ CN-1105
+Q: A 24-year-old unmarried woman who works in the service industry does not deny having had sexual intercourse. Half a month ago, erythema appeared on her trunk, limbs, hands, palms, and soles, without itching or pain. Examination shows symmetrically distributed rose-colored oval macules on the trunk and limbs, and soybean-sized copper-red lesions with collarette scaling on the palms and soles. The most likely diagnosis is:
+A: Pityriasis rosea
+B: Syphilis
+C: Measles
+D: Erythema nodosum
+
+@@ CN-3028
+Q: A 62-year-old man has a 10-year history of type 2 diabetes, treated with oral metformin 0.5 mg tid and glimepiride 4 mg qd; his fasting blood glucose is 7–9 mmol/L, and postprandial glucose has not been monitored. Two weeks ago, after a cold, he stopped his medications on his own and gradually developed fatigue, weakness, thirst, and polydipsia. Over the past 3 days he has had marked weakness, restlessness, and incoherent speech; for 1 day he has had poor appetite and nausea without vomiting and has not eaten. Physical examination: BP 140/90 mmHg, overweight, delirious, heart rate 100/min, coarse breath sounds in both lungs. Urine glucose (++++), ketones (+), serum sodium 150 mmol/L. 1. The patient's condition should first be considered as:
+A: Hypoglycemic coma
+B: Diabetic hyperosmolar hyperglycemic syndrome
+C: Severe pneumonia
+D: Stroke
+N: 原文“二甲双胍0.5mg”疑为 0.5g，照原文译为 0.5 mg。
+
+@@ CN-0793
+Q: A 12-month-old girl has recently developed tremors of the hands and feet, a sallow complexion, intellectual delay, and rarely cries or smiles. Examination: sallow skin and mucous membranes, mild hepatosplenomegaly, ankle clonus (+). Blood count: RBC 2.0×1012/L, Hb 90 g/L, WBC 4×109/L, hypersegmented neutrophils. The diagnosis should be:
+A: Nutritional iron deficiency anemia
+B: Aplastic anemia
+C: Nutritional megaloblastic anemia
+D: Anemia of infection
+
+@@ CN-0624
+Q: A 39-year-old male businessman with a history of sexual contact with sex workers has had fever, headache, general malaise, and loss of appetite for 1 week, with generalized painless lymphadenopathy. WBC 3.5×109/L, CD4/CD8 ratio 1.0, otherwise unremarkable. Which disease is most likely in this case?
+A: Acute lymphadenitis
+B: AIDS
+C: Hodgkin disease
+D: Leptospirosis
+N: “冶游史”译为 history of sexual contact with sex workers。
+
+@@ CN-1476
+Q: A 4-month-old girl with diarrhea and moderate dehydration had her dehydration corrected with intravenous fluids, but then suddenly became listless and somnolent with shallow breathing; heart rate 140/min, muffled heart sounds, abdominal distension, and absent knee reflexes. Serum sodium 145 mmol/L, potassium 3.2 mmol/L. ECG shows sinus tachycardia with flattened T waves. 2. The infant should immediately be given:
+A: Plasma 20 ml/kg by intravenous infusion
+B: 10% potassium chloride 3–4 ml/kg added to the infusion fluid, by intravenous infusion
+C: 1.4% sodium bicarbonate 20 ml/kg by intravenous infusion
+D: 10% potassium chloride 1–2 ml/kg added to the infusion fluid, by intravenous infusion
+
+@@ CN-1485
+Q: A 35-year-old married woman had scant vaginal bleeding after 50 days of amenorrhea, which stopped after 3 days; she did not seek medical care. She now has 5 months of amenorrhea, has not felt fetal movements, and has had scant vaginal bleeding for 7 days. 3. The best management is:
+A: Check the platelet count and bleeding and clotting times to assess coagulation function, and decide on management according to uterine size
+B: Intravenous oxytocin infusion to allow spontaneous expulsion
+C: Wait for spontaneous expulsion
+D: Immediate hysterotomy to remove the fetus
+
+@@ CN-1041
+Q: A 62-year-old man with recurrent cough and sputum production for 15 years and exertional dyspnea for 5 years was admitted after 1 week of worsening. On admission he was alert, and arterial blood gas analysis showed PaCO2 50 mmHg and PaO2 45 mmHg. After oxygen was given by face mask, he became unresponsive to verbal stimuli; repeat arterial blood gas analysis showed PaCO2 90 mmHg and PaO2 75 mmHg. The main cause of his impaired consciousness is:
+A: Electrolyte disturbance
+B: Cerebrovascular disease
+C: Pulmonary encephalopathy
+D: Toxic encephalopathy due to infection
+
+@@ CN-0966
+Q: A 32-year-old man has had sudden severe epigastric pain for 2 hours that has spread to the right lower abdomen and then the entire abdomen. He has a more than 10-year history of "stomach pain" that was never evaluated or treated. Examination: board-like rigidity of the abdomen, tenderness and rebound tenderness (+), and loss of liver dullness. 2. The preferred examination is:
+A: Upright abdominal X-ray
+B: Blood biochemistry
+C: Serum amylase
+D: Abdominal ultrasound
+
+@@ CN-2364
+Q: A 20-year-old man was admitted with altered consciousness for 2 hours. He has had type 1 diabetes for 5 years, treated with long-term subcutaneous insulin, which he stopped 3 days ago because of diarrhea. Examination: blood pressure 70/50 mmHg, signs of moderate dehydration of the skin, deep and rapid breathing with a rotten-apple odor, heart rate 130/min. 2. The test most likely unrelated to the diagnosis is:
+A: Serum electrolytes
+B: Blood glucose
+C: Urine glucose and urine ketones
+D: Blood culture
+N: 选项 A 原文“电锯质”为“电解质”笔误。
+
+@@ CN-3086
+Q: A 29-year-old man was admitted after a compression injury to the left lower chest, with abdominal pain, nausea, and vomiting. Examination: pallor, cold and clammy extremities, pulse 120/min, blood pressure 80/60 mmHg; abdominal paracentesis yields non-clotting blood. The correct management principle is:
+A: Send the patient directly to the operating room for surgery
+B: Rapid large-volume fluid infusion to correct shock
+C: Active anti-shock treatment with simultaneous prompt surgery
+D: Anti-infective treatment and hemostasis
+
+@@ CN-3113
+Q: A 45-year-old woman has had irregular menstruation for more than 2 years and irregular vaginal bleeding for 20 days. Examination: moderately anemic appearance; the uterus is slightly enlarged, somewhat soft, and nontender; no abnormality is palpable in the parametria. To establish the diagnosis, the preferred examination is:
+A: Liquid-based cytology test
+B: Urine hCG test
+C: Pelvic CT
+D: Fractional curettage
+
+@@ CN-0410
+Q: A 33-year-old married woman with regular menstrual cycles (4–5 days/21 days) had 3 years of infertility, followed by 2 spontaneous abortions in early pregnancy of unknown cause. She plans to conceive again soon and comes for consultation. 1. Which of the following diagnoses is most likely?
+A: Luteal phase defect
+B: Uterine fibroids
+C: Genital tract malformation
+D: Endometrial polyp
+
+@@ CN-0400
+Q: A 1-year-old boy has had fever for 9 days. Examination: T 39℃, conjunctival injection, bright red and cracked lips, strawberry tongue, light red maculopapular rash on the skin, a broad-bean-sized lymph node in the right neck, coarse breath sounds in both lungs, heart rate 130/min, soft abdomen with no hepatosplenomegaly, and slight membranous desquamation at the tips of the fingers and toes. Laboratory tests: WBC 19×109/L, N 0.72, L 0.28, PLT 420×109/L, ESR 120 mm/h. The most likely diagnosis is:
+A: Scarlet fever
+B: Juvenile rheumatoid arthritis
+C: Infectious mononucleosis
+D: Kawasaki disease
+
+@@ CN-1521
+Q: A 44-year-old woman has had recurrent chest pain for 4 weeks; the attacks are related to exertion and emotion and are relieved by rest. Four hours ago she developed persistent, progressively worsening pain with shortness of breath and inability to lie flat. Blood pressure 110/70 mmHg, heart rate 130/min, regular rhythm; a grade 3/6 systolic murmur is heard at the apex, and scattered wheezes and moist rales are heard over both lungs. 2. The preferred examination is:
+A: Chest X-ray
+B: Electrocardiogram
+C: Echocardiography
+D: Coronary angiography
+
+@@ CN-1770
+Q: A 68-year-old man complained of chest tightness during defecation, then collapsed, became unresponsive to verbal stimuli, and developed cyanotic skin. The clinical finding most helpful in confirming cardiac arrest is:
+A: Respiratory arrest
+B: Cyanosis of the skin
+C: Absent heart sounds
+D: Absent radial pulse
+
+@@ CN-1074
+Q: A male patient developed abdominal pain and diarrhea with tenesmus after eating fruit; his temperature is 38.5℃. Complete blood count: WBC 10×109/L, neutrophils 0.9, lymphocytes 0.1. Stool routine: pus (++), RBC 6/HP, WBC 10/HP. The most likely diagnosis is:
+A: Bacillary dysentery
+B: Typhoid fever
+C: Viral enteritis
+D: Food poisoning
+N: 原文“红细胞6爪/HP”疑为“6个/HP”，按“6个”译。
+
+@@ CN-2904
+Q: A 40-year-old woman with chronic hepatitis B has had fever for 4 days (temperature 38℃) with nausea, vomiting, and darkening of the urine. Tests: ALT 800 U/L, quantitative bilirubin 120 μmol/L, anti-HEV IgM (+). The diagnosis to consider is:
+A: Chronic hepatitis B with acute hepatitis E
+B: Active chronic hepatitis B
+C: Chronic hepatitis B with acute hepatitis D
+D: Chronic severe hepatitis
+
+@@ CN-3014
+Q: A 66-year-old woman has had right upper quadrant pain with fever and chills for 5 days. She has a 20-year history of diabetes and underwent cholecystectomy for cholelithiasis 2 years ago. Physical examination: scleral icterus; no abnormalities of the heart or lungs; the liver is palpable 2 cm below the costal margin with tenderness (+) and percussion tenderness over the liver area (+). Complete blood count: WBC 15×109/L, N 0.85. 1. To establish the diagnosis, the preferred examination is:
+A: Liver biopsy
+B: Abdominal ultrasound
+C: Intravenous cholangiography
+D: Abdominal cholangiography
+N: 与 CN-1417 是同一病例的两个小题，题干译法保持一致。
+
+@@ CN-1747
+Q: A 20-year-old man took sleeping pills continuously for 2 months because of insomnia. When he stopped them suddenly, he developed insomnia, excessive sweating, headache, hand tremor, and general malaise. The drug he took was probably:
+A: Chlorpromazine
+B: Barbiturate hypnotics
+C: Perphenazine
+D: Phenergan
+
+@@ CN-0092
+Q: A 27-year-old man has had redness, swelling, and pain beside the nail of his right index finger for 1 day. Three days ago, the area was pricked by a wood splinter. Laboratory tests: WBC 15.0×109/L, N 0.79. The bacterium that commonly causes this infection is:
+A: Staphylococcus aureus
+B: Escherichia coli
+C: Clostridium tetani
+D: Pseudomonas aeruginosa
+
+@@ CN-1114
+Q: Ten days postpartum, a woman has distending pain in the left breast and fever. Examination: temperature 38.7℃; the skin over the upper outer quadrant of the left breast is warm, red, swollen, and tender, with a mass about 5 cm × 5 cm that is fluctuant at the center. 2. The most appropriate treatment is:
+A: Surgical excision of the necrotic, liquefied fat tissue
+B: Admission for breast cancer treatment
+C: High-dose antibiotics
+D: Immediate incision and drainage of the pus
+
+@@ CN-1834
+Q: A 40-year-old man has pain in the distal femur and limited knee flexion. Examination: a localized swelling on the medial side of the distal femur, with tenderness and slightly increased skin temperature. X-ray: an eccentric osteolytic lesion in the medial femoral condyle, with the cortex expanded outward and thinned, and no obvious periosteal reaction. The diagnosis to consider is:
+A: Giant cell tumor of bone
+B: Enchondroma
+C: Eosinophilic granuloma
+D: Fibrous dysplasia of bone
+N: 原文“股骨内侧稞”为“髁”笔误。
+
+@@ CN-1939
+Q: A 35-year-old man fell from a height 2 months ago, sustaining a compression fracture of the first lumbar vertebra with incomplete paralysis of both lower limbs. Myelography shows an incomplete block, with the spinal cord compressed by a bony ridge protruding backward from the posterior margin of the first lumbar vertebra. The treatment that should be used at this time is:
+A: Functional self-reduction
+B: Laminectomy and decompression
+C: Two-table reduction method
+D: Posterolateral decompression of the spinal canal
+N: 选项 A“自身功能复位”、C“两桌法复位”是国内教材术语，没有通用英文名，按字面译。
+
+@@ CN-1128
+Q: A 20-year-old man has had pallor and fatigue for 1 week. He has lymphadenopathy and splenomegaly; WBC count 32.0×109/L; blasts account for 0.83 of bone marrow cells; peroxidase staining is negative. 3. If he develops headache with occasional vomiting, increased CSF pressure, and a few immature cells in the CSF, the treatment that should be added is:
+A: Splenectomy
+B: Platelet transfusion
+C: Leukapheresis
+D: Intrathecal methotrexate
+N: 选项 C 原文“自细胞去除术”疑为“白细胞去除术”笔误，按 Leukapheresis 译。
+
+@@ CN-1540
+Q: A 28-year-old primigravida with no history of diabetes is at 26 weeks of gestation and undergoes a 2-hour glucose tolerance test. Her blood glucose levels are 5.2, 9.8, 10.0, and 8.5 mmol/L, respectively. One week later, her 2-hour postprandial blood glucose is 8.7 mmol/L. The current diagnosis is:
+A: Normal glucose tolerance
+B: Gestational diabetes mellitus
+C: Pre-existing diabetes complicating pregnancy
+D: Specific type of diabetes
+
+@@ CN-3330
+Q: A 60-year-old man who has been hospitalized for 10 days for cerebral infarction developed sudden dyspnea 2 hours ago. He has no history of chronic lung disease. Examination: blood pressure 150/80 mmHg, tachypnea, cyanotic lips, marked inspiratory retractions (three-depression sign), wheezes audible over the lungs, and decreased breath sounds in both lungs. The most likely cause of his dyspnea is:
+A: Bronchial asthma
+B: Acute left heart failure
+C: Pulmonary infarction
+D: Tracheal foreign body
+
+@@ CN-0271
+Q: A 30-year-old primipara at 39 weeks of gestation experiences persistent severe lower abdominal pain during labor, resists palpation of the abdomen, and is restless. Obstetric examination: lower abdominal tenderness, fetal position not clearly palpable, irregular fetal heart rate, arrest of cervical dilation, and arrest of descent of the presenting part. The diagnosis is "hypertonic uterine dysfunction." Which of the following measures is incorrect?
+A: The management principle is to regulate uterine contractions and restore their normal rhythm and polarity
+B: Immediate intravenous injection of oxytocin
+C: Administration of a strong sedative
+D: Cesarean section should be performed in all cases not corrected by the above management
+
+@@ CN-2992
+Q: A patient was brought to the hospital 2 h after a traffic accident, coughing and complaining of chest pain. Examination: T 36.5℃, P 130 beats/min, R 30 breaths/min, BP 12.0/8.00 kPa (90/60 mmHg); conscious; marked tenderness over the right chest, diminished breath sounds over the right lung, and signs of a fracture in the lower limb. Chest X-ray shows a right hydropneumothorax. This patient's type of injury is:
+A: Penetrating injury
+B: Blind-tract wound
+C: Crush injury
+D: Closed injury
+
+
+@@ CN-0661
+Q: A 55-year-old man has had episodes of blackout (amaurosis) for 4 years, accompanied by chest tightness and fatigue, worsening over the past year. Examination: heart not enlarged, heart rate 45/min with irregular rhythm, no rales in either lung, no edema of the lower limbs. 1. The ECG shows markedly prolonged P-P intervals of up to 2.6 seconds, with no P waves or QRS complexes in between; the long P-P intervals are not multiples of the basic sinus P-P interval. This is most likely:
+A: Sinus bradycardia
+B: Sinus arrhythmia
+C: Second-degree sinoatrial block
+D: Sinus arrest
+
+@@ CN-0375
+Q: A 21-year-old man caught a "cold" 3 days ago after being chilled; his symptoms have improved. One hour ago, he developed shortness of breath after playing in a basketball game. Examination: scattered wheezes in both lungs, heart rate 84/min. The most likely mechanism of his illness is:
+A: Increased pulmonary vascular resistance
+B: Heart failure
+C: Imbalance of neural regulation
+D: Airway hyperresponsiveness
+
+@@ CN-2851
+Q: A 22-year-old woman was admitted with altered consciousness for 2 h. She has had type 1 diabetes for 5 years, treated with long-term subcutaneous insulin, which she stopped 3 d ago because of diarrhea. Examination: blood pressure 70/50 mmHg, signs of moderate dehydration of the skin, deep and rapid breathing with a rotten-apple odor, heart rate 130/min. 4. To establish the diagnosis, in addition to blood glucose measurement, which test should be performed first?
+A: Blood lactate + blood gas analysis
+B: Blood gas analysis + BUN, Cr
+C: Blood ketones + blood gas analysis
+D: Glycated hemoglobin + BUN, Cr
+N: 选项 D 原文“糖基化血红蛋”缺“白”字，按“糖基化血红蛋白”译。题干与 CN-2364 相似（性别、年龄不同），译法保持一致。
+
+@@ CN-1773
+Q: A 48-year-old man has had fever and cough for 2 months and intermittent small-volume hemoptysis for 10 days. Examination: T 37.6℃, BP 120/70 mmHg. No dry or moist rales are heard in either lung. Chest X-ray shows a round patchy opacity in the apicoposterior segment of the upper lobe. The most likely diagnosis is:
+A: Secondary pulmonary tuberculosis
+B: Bronchogenic carcinoma
+C: Bronchiectasis
+D: Klebsiella pneumoniae pneumonia
+
+@@ CN-3411
+Q: An 18-year-old man has had chills and high fever for 15 days, with right upper quadrant pain, nausea, vomiting, and generalized fatigue. Complete blood count: WBC 18.6×109/L, N 0.92. Abdominal ultrasound shows multiple anechoic fluid areas in the liver, the largest 1.5 cm in diameter. The most important treatment at this time is:
+A: Intravenous antibiotic therapy
+B: Laparoscopic drainage
+C: Incision and drainage of the abscess
+D: Needle aspiration and drainage of the abscess
+
+@@ CN-2376
+Q: An 8-month-old boy has had persistent high fever, frequent cough, and listlessness for 5 days; his shortness of breath has worsened over the past 2 days, and today he had 3 generalized seizures and is drowsy. Examination: temperature 40.0℃, respiratory rate 56/min, heart rate 148/min, a few medium and fine moist rales in both lungs, bronchial breath sounds over the left lower lung; WBC count 4.0×109/L; lumbar puncture shows slightly elevated intracranial pressure with normal routine CSF findings. 1. The most likely diagnosis is:
+A: Streptococcus pneumoniae pneumonia
+B: Staphylococcus aureus pneumonia
+C: Mycoplasma pneumonia
+D: Adenovirus pneumonia
+
+@@ CN-0376
+Q: A 23-year-old woman, G0P0, has had dull right lower abdominal pain for half a month, worsening over the past 5 hours. Her menstrual cycles are irregular. Examination: T 37.0℃, P 96/min, R 23/min, BP 105/75 mmHg. Gynecologic examination: a tender solid mass about 6 cm in size is palpable to the right of the uterus; the uterus and left adnexa are unremarkable. Serum AFP 900 μg/L. 3. The preferred treatment after surgery is:
+A: Chemotherapy
+B: Radiotherapy
+C: Biological therapy
+D: Endocrine therapy
+N: 与 CN-2289 是同一病例的两个小题，题干译法保持一致。
+
+@@ CN-2645
+Q: A 25-year-old man was admitted with a high small-bowel fistula of 1 day's duration. After admission, parenteral nutrition was infused through an internal jugular venous catheter. Two weeks later, he suddenly developed chills and high fever, without cough or sputum; there is no abdominal tenderness or rebound tenderness. 1. The most likely diagnosis is:
+A: Hyperosmolar nonketotic coma
+B: Pulmonary infection
+C: Catheter-related sepsis
+D: Pharyngolaryngeal infection
+
+@@ CN-0832
+Q: A 28-year-old male farmer from the suburbs of Chengdu has had chills and fever for 5 days, and headache and vomiting for 1 day; he was admitted on August 12. Examination: temperature 39–41℃, with fatigue, generalized muscle aches, conjunctival injection, and neck stiffness. Blood WBC 12×109/L, urine protein (++). 1. The most likely diagnosis is:
+A: Epidemic hemorrhagic fever
+B: Leptospirosis
+C: Typhus
+D: Glomerulonephritis
+
+@@ CN-0367
+Q: A 35-year-old male patient has had paroxysmal headache, palpitations, and sweating for 3 years. This time, after emotional agitation, he had an attack of severe headache, palpitations, and profuse sweating and came to the emergency department. Examination shows pallor, blood pressure 26.7/17.3 kPa (200/130 mmHg), and heart rate 136/min. 1. Which of the following tests should be used for initial screening diagnosis in this patient?
+A: White blood cell count
+B: Thyroid function
+C: 24-hour urine VMA qualitative test
+D: 24-hour urine free cortisol measurement
+N: 原文“初筛断”疑为“初筛诊断”，选项 A“记数”为“计数”笔误，均按本意译。
+
+@@ CN-0595
+Q: A 70-year-old man with intermittent cough for more than 30 years was admitted with 2 days of worsening symptoms and impaired consciousness. Examination: T 38.0℃, P 102/min, R 21/min, BP 120/80 mmHg; restless; conjunctival congestion and edema; cyanotic lips. Barrel chest; wheezes over both lungs and a few moist rales at both lung bases. 1. The most meaningful test for diagnosis is:
+A: Electrocardiogram
+B: Electroencephalogram
+C: Arterial blood gas analysis
+D: Chest CT
+
+@@ CN-1894
+Q: A 1-year-old girl is still exclusively breastfed and refuses complementary foods. Over the past month she has become progressively pale and less active, and she eats clods of dirt. Blood count: Hb 60 g/L, RBC 3.05×1012/L, WBC 8×109/L, PLT 225×109/L, MCV 74 pg, MCH 26 fl, MCHC 28%. 2. Which test should be considered?
+A: Serum ferritin measurement
+B: Serum vitamin B12 measurement
+C: Serum folate measurement
+D: Peripheral blood smear
+N: 原文 MCV、MCH 的单位写反了（应为 MCV 74 fl、MCH 26 pg），照原文保留。
+
+@@ CN-2387
+Q: A 5-year-old child has blood in the stool; the blood is fresh, small in amount, and on the surface of the stool. Which disease is most likely?
+A: Hemorrhoids
+B: Rectal cancer
+C: Rectal polyp
+D: Perianal abscess
+
+@@ CN-1252
+Q: A 5-year-old girl has had recurrent pharyngotonsillitis over the past six months and has now had fever for 2 weeks. When the fever subsides each day she is in good spirits, but she has become progressively pale and has migratory pain in the elbows and knees. Examination reveals muffled heart sounds and a blowing systolic murmur at the apex. This suggests that the child may have:
+A: Rheumatic myocarditis
+B: Changes caused by the fever
+C: Mitral stenosis
+D: No clinical significance
+
+@@ CN-2944
+Q: A 50-year-old man was admitted through the emergency department after 2 days of vomiting and diarrhea and half a day of confusion and restlessness. Examination: BP 110/70 mmHg, clouded consciousness, moderate scleral icterus, several spider angiomas on the neck. Heart and lungs unremarkable; abdomen soft; liver not palpable below the costal margin; spleen palpable 3 cm below the costal margin; scattered petechiae on both upper limbs. Hb 90 g/L, WBC 3.22×109/L, blood glucose 7.0 mmol/L, urine glucose (+), urine ketones (−), urine microscopy (−). 2. The most valuable auxiliary test for confirming the diagnosis is:
+A: Blood gas analysis
+B: Abdominal CT
+C: Liver function tests
+D: Blood ammonia
+
+@@ CN-0415
+Q: A 20-year-old man sustained a blast injury to the right forearm 4 hours ago. The largest wound is 5 cm long, with heavy bleeding and muscle involvement; X-ray shows no fracture and no metallic foreign body. The best management of the wound is:
+A: Debridement followed by delayed suture
+B: Compression bandaging to stop bleeding, and observation
+C: Bandaging and plaster immobilization of the limb
+D: Debridement with primary suture
+
+@@ CN-1278
+Q: A 60-year-old woman has had distending pain throughout the abdomen for 3 months, with progressively difficult defecation, going from once a day to once every 2–3 days. The stools contain mucus or blood. Examination: anemic appearance; abdominal distension; no visible bowel pattern; hyperactive bowel sounds; no palpable mass. The most likely diagnosis is:
+A: Ileocecal tuberculosis
+B: Adhesive intestinal obstruction
+C: Carcinoma of the descending colon
+D: Familial polyposis
+
+@@ CN-0056
+Q: A 7-month-old infant with pneumonia has a temperature of 39℃, upward rolling of the eyes, convulsions, coma, and a bulging anterior fontanelle. This suggests the complication of:
+A: Heart failure
+B: Toxic encephalopathy
+C: Hypocalcemic convulsions
+D: Hypoglycemia
+
+@@ CN-2311
+Q: A patient develops breast cancer. Pathologic examination shows cancer cells that have broken through the ductal basement membrane into the stroma, arranged in solid cords, trabeculae, or nests without obvious glandular structures, with roughly equal amounts of parenchyma and stroma. This carcinoma is:
+A: Scirrhous carcinoma
+B: Lobular carcinoma in situ
+C: Medullary carcinoma
+D: Invasive ductal carcinoma, simplex type
+N: 选项 D“单纯癌”是国内病理分类术语（carcinoma simplex），按字面译。
+
+@@ CN-3339
+Q: A 40-year-old man has had headache with nausea and vomiting for 3 months. Over the past 3 days, the headache has become severe, with projectile vomiting, generalized weakness, and inability to stand. Examination: the patient is drowsy and appears to be in distress; funduscopy shows marked papilledema with flame-shaped hemorrhages at the disc margins; temperature 37℃. A CSF examination 2 months ago showed WBC 0.01×109/L. 1. The first diagnosis to consider is:
+A: Encephalitis
+B: Increased intracranial pressure
+C: Purulent meningitis
+D: Acute optic neuritis
+
+@@ CN-2355
+Q: A 70-year-old woman takes oral aspirin for hypertension and coronary heart disease. One day ago she presented with chest tightness and precordial pain, and tests showed a markedly elevated myocardial creatine phosphokinase level. The likely cause is:
+A: Myocardial infarction
+B: Gastric ulcer
+C: Hepatic space-occupying lesion
+D: Deep vein thrombosis
+
+@@ CN-0275
+Q: A 31-year-old woman developed neck pain and low-grade fever 1 week ago, to which she paid no attention. After her symptoms worsened, she came to the outpatient clinic, where her thyroid was found to be markedly enlarged, tender, and nodular. The first diagnosis to consider is:
+A: Graves disease
+B: Chronic lymphocytic thyroiditis
+C: Subacute thyroiditis
+D: Goiter
+N: 原文“出院”疑为“出现”笔误，“有结节先考虑的是”疑脱“首”字，均按本意译。
+
+@@ CN-2556
+Q: A 22-day-old boy was born at term by vaginal delivery with a birth weight of 3100 g and has been breastfed since birth. Jaundice appeared on day 3 and has not resolved. He feeds well and his temperature is normal. Examination: weight 3750 g; no abnormalities other than jaundice. Routine blood and urine tests are normal; serum bilirubin 204 μmol/L. How should he be managed?
+A: Measure G-6PD activity
+B: Blood culture
+C: Temporarily suspend breastfeeding
+D: None of the above
+
+@@ CN-3148
+Q: A 13-year-old boy fell 10 days ago and has had pain above the left knee for 5 days, with high fever above 39℃. The skin above the knee is warm and tender, the left knee is held in flexion, the floating patella test is negative, and X-ray shows no abnormality. Layered local needle aspiration yields turbid fluid from beneath the periosteum. The diagnosis should be:
+A: Acute hematogenous osteomyelitis of the distal left femur
+B: Ewing sarcoma
+C: Abscess of the left thigh
+D: Tuberculosis of the left femur
+
+@@ CN-1845
+Q: A 9-year-old boy presents with fever for 3 weeks and knee pain for 1 week. Examination: T 38.2℃, P 108/min, no pharyngeal congestion; a grade III blowing systolic murmur and a diastolic rumbling murmur are heard at the apex; lungs and abdomen (−); both knees are red and swollen with limited movement. 4. The appropriate treatment is:
+A: Aspirin, for 3–6 weeks
+B: Prednisone, for 8–12 weeks
+C: Aspirin, for 8–12 weeks
+D: Gold preparations, for 3–6 weeks
+
+@@ CN-2335
+Q: A male patient has a basilar skull fracture with cerebrospinal fluid rhinorrhea. Which of the following treatments is incorrect?
+A: Packing the nasal cavity with epinephrine-soaked gauze
+B: Avoiding lumbar puncture
+C: Antibiotic therapy
+D: Preventing constipation and upper respiratory tract infection
+
+@@ CN-0714
+Q: A 6-year-old boy has had fever and diarrhea for 1 day, with 7–8 bowel movements per day of mucopurulent bloody stools, abdominal pain, and tenesmus. He had eaten unwashed cucumbers before the illness. He is diagnosed with bacillary dysentery. Its type is:
+A: Mild type
+B: Common type
+C: Toxic type
+D: Severe type
+
+@@ CN-2248
+Q: A 29-year-old woman had massive hemorrhage during childbirth and subsequently developed apathy, dullness, reduced speech, slowed thinking, decreased activity, amenorrhea, breast atrophy, and loss of pubic and axillary hair. She is diagnosed with Sheehan disease. 2. The main treatment for this patient is:
+A: Perphenazine should be used with caution
+B: Diazepam should be used with caution
+C: Hormone replacement therapy
+D: Prevention of infection
+N: 原文“主要的治是”脱“疗”字，按“治疗”译。
+
+@@ CN-1841
+Q: A 31-year-old woman has had cough, purulent sputum, and intermittent hemoptysis for 10 years. Over the past 5 days, after catching a chill, her sputum production has increased and she has had hemoptysis. 1. The most likely diagnosis is:
+A: Lobar pneumonia
+B: Bronchiectasis
+C: Lung abscess
+D: Chronic bronchitis
+
+@@ CN-1615
+Q: A 28-year-old woman was found comatose and in shock in a room with a stove, and an empty bottle of dichlorvos was also found. Examination: temperature 36℃, blood pressure 90/60 mmHg, cold extremities, absent tendon reflexes, and first-degree atrioventricular block on the ECG. Urine glucose (+), urine protein (+), blood COHb 60%. 1. The most likely diagnosis for this patient is:
+A: Acute organophosphate pesticide poisoning
+B: Acute barbiturate poisoning
+C: Acute CO poisoning
+D: Acute nitrite poisoning
+N: 原文“脉搏90/60mmHg”应为血压，按 blood pressure 译。“敌敌畏”译为 dichlorvos。
+
+@@ CN-2982
+Q: A 72-year-old man has had urinary frequency, difficulty voiding, and a weak, broken urinary stream for more than six months. He has had an episode of acute urinary retention. He was diagnosed with benign prostatic hyperplasia after examination. Lung, liver, and kidney function tests are normal. 2. If the patient chooses conservative treatment, the usual regimen is:
+A: Intermittent catheterization
+B: Anti-inflammatory therapy
+C: α-receptor blockers
+D: Laser therapy
+
+@@ CN-2271
+Q: A 22-year-old man developed fever and heart failure after tonsillectomy. Blood cultures on blood agar grew small colonies surrounded by greenish hemolytic zones. Smear staining showed gram-positive cocci in chains, and he was diagnosed with α-hemolytic streptococcal endocarditis. Which of the following can form colonies with greenish hemolytic zones?
+A: β-hemolytic streptococcus
+B: Staphylococcus aureus
+C: Staphylococcus epidermidis
+D: Pneumococcus
+
+@@ CN-3071
+Q: A 50-year-old woman has had poor appetite for 5 years and pallor and fatigue for six months. Gastroscopy shows pale, thinned mucosa of the gastric body with clearly visible blood vessels. The most likely laboratory finding is:
+A: Increased basal gastric acid secretion
+B: Normocytic normochromic anemia
+C: Decreased serum gastrin level
+D: Decreased serum vitamin B12 level
+
+@@ CN-1627
+Q: A 30-year-old man sustained a head injury 6 h ago, with transient loss of consciousness after the injury, and became comatose again 3 h later. Examination shows a scalp hematoma over the left temporal region and a dilated left pupil. CT shows a left temporal epidural hematoma. 2. The temporal epidural hematoma has caused:
+A: Primary cerebral edema
+B: Secondary cerebral edema
+C: Transtentorial herniation
+D: Foramen magnum herniation
+
+@@ CN-1146
+Q: A 40-year-old woman underwent excision of a solitary right thyroid mass without cervical lymphadenopathy; the pathology report showed papillary thyroid carcinoma. Sutures were removed 5 days after surgery. After suture removal, which of the following should be done for the patient?
+A: Oral thyroid tablets
+B: Reoperation to remove the lymph nodes on the affected side
+C: Reoperation to completely remove the affected lobe together with the isthmus, plus long-term oral thyroxine tablets
+D: Radiotherapy to the neck
+
+@@ CN-0063
+Q: A 28-year-old married woman presents with weight loss, fatigue, increased appetite, and palpitations for 3 months; she has taken oral contraceptives for the past 2 years. 3. Once clinical and laboratory examinations confirm Graves disease, which treatment should this patient receive?
+A: Methimazole (Tapazole) therapy
+B: Propylthiouracil plus propranolol therapy
+C: Potassium perchlorate therapy
+D: Potassium carbonate therapy
+N: 选项 D“碳酸钾”照原文译（可能是“碳酸锂”之误，但无法确定，且不影响答案）。“他巴唑”即甲巯咪唑。
+
+@@ CN-0515
+Q: A 45-year-old man has had cough, sputum, and wheezing since childhood, mostly triggered by catching a chill and relieved by intravenous "penicillin". He had no attacks between the ages of 10 and 20. After age 20 he had one severe attack with profuse sweating, generalized cyanosis, and inability to lie flat (sitting upright); wheezes were heard over the lungs, and the attack was completely relieved by intravenous "aminophylline" and "dexamethasone". Since then he has had recurrent mild nocturnal wheezing more than 3 times a week that keeps him from sleeping; PEF variability is 35%. Examination: no dry or moist rales on auscultation of both lungs; heart rate 89/min. 1. The most likely diagnosis is:
+A: Bronchial asthma, non-acute-exacerbation phase
+B: Congenital heart disease with acute left heart failure
+C: Cor pulmonale with cardiac insufficiency
+D: Acute exacerbation of asthmatic chronic bronchitis
+
+@@ CN-0193
+Q: A 15-year-old girl has had anemia and jaundice for 5 years. The spleen is palpable 2.5 cm below the costal margin, of medium consistency. Hemoglobin 90 g/L, reticulocytes 0.05, normal white blood cell and platelet counts. Erythrocyte osmotic fragility test: hemolysis begins in 0.7% saline. Her father also has mild jaundice. 2. The most valuable laboratory test for establishing the diagnosis is:
+A: Peripheral blood smear
+B: Bone marrow examination
+C: Serum iron and total iron-binding capacity
+D: Hemoglobin electrophoresis
+
+@@ CN-0567
+Q: A 63-year-old man has gradually developed tremor of both lower limbs over the past year, prominent at rest, with slowness of movement, walking with small steps and a tendency to rush forward, and reduced facial expression. The most likely site of the lesion is:
+A: Internal capsule
+B: Caudate nucleus
+C: Subthalamic nucleus
+D: Substantia nigra
+
+@@ CN-0112
+Q: A 45-year-old man was found on a health check to have fasting blood glucose 8 mmol/L, 2-hour postprandial blood glucose 13 mmol/L, serum triglycerides 3.5 mmol/L, and LDL cholesterol 3.6 mmol/L. He has no obvious symptoms, and he has lost 10 kg over the past six months. Examination: BP 160/110 mmHg, BMI 28, no positive findings on cardiopulmonary examination. 3. The preferred lipid-lowering drug for this patient is:
+A: Statins
+B: Fibrates
+C: Vitamin E
+D: Niacin
+
+@@ CN-2445
+Q: 5. A 30-year-old man sustained an electrical burn to the first web space of the right hand and surrounding tissues and came to the hospital 4 hours after the injury. On admission he is in generally good condition, blood pressure 110/70 mmHg, heart rate 80/min. The range of motion of the right thumb and index finger is mildly limited; distal circulation and range of motion are normal; the wound on the right hand is about 3 cm2 and covered with eschar. During emergency debridement, the eschar and necrotic tissue were completely removed, exposing the right thumb metacarpophalangeal joint, with the joint capsule appearing intact. The wound should be repaired with:
+A: Razor-thin split-thickness skin graft
+B: Intermediate split-thickness skin graft
+C: Full-thickness skin graft
+D: Skin flap
+
+@@ CN-0075
+Q: A 32-year-old woman has a 4-year history of heart disease. Recently she has had palpitations; auscultation reveals a heart rate of 100/min, an absolutely irregular rhythm, a first heart sound of varying intensity, and a diastolic rumbling murmur at the apex. 1. The auscultation findings most likely indicate:
+A: Sinus tachycardia
+B: Atrial fibrillation
+C: Premature ventricular contractions
+D: Premature atrial contractions
+
+@@ CN-0307
+Q: A middle-aged man has had a strained relationship with his wife in recent years. He often has insomnia, questions his wife at night about her whereabouts during the day, searches the items in her bag, and follows her during the day. He believes his wife is having an improper relationship with a male colleague at her workplace; he once wrote letters to her workplace "reporting and exposing" this and made anonymous phone calls warning the male colleague. At meals, he believes the food tastes of laundry detergent and suspects that his wife is conspiring with others against him. 2. Which type of hallucination does the patient have?
+A: Olfactory hallucination
+B: Auditory hallucination
+C: Visual hallucination
+D: Gustatory hallucination
+
+@@ CN-0799
+Q: A 40-day-old boy, born post-term, developed jaundice on day 3 after birth that has not yet completely resolved. Since birth he has cried little and moved little. He feeds fairly well and has a yellow stool once every 2 days. His abdomen is soft but rather distended, with an umbilical hernia; the liver is palpable 2 cm below the costal margin. Serum total bilirubin 170 μmol/L, conjugated bilirubin 21 μmol/L, hemoglobin 110 g/L, RBC 3.8×109/L. 1. The most likely diagnosis in this infant is:
+A: Congenital biliary atresia
+B: Neonatal hepatitis
+C: Congenital hypothyroidism
+D: Congenital megacolon
+N: 原文红细胞“3.8×109/L”数量级不对（应为 ×10^12/L），照原文保留。
+
+@@ CN-0163
+Q: A 63-year-old man woke up in the morning with slurred speech and difficulty moving his right limbs. He was previously healthy. Examination 5 hours after onset: alert, blood pressure 120/80 mmHg, right central facial palsy, tongue palsy, right upper and lower limb muscle strength grade 2, and decreased pain sensation on the right side of the body; CT shows no abnormality. 1. The likely site of the lesion is:
+A: Left anterior cerebral artery
+B: Right anterior cerebral artery
+C: Left middle cerebral artery
+D: Right middle cerebral artery
+
+@@ CN-0322
+Q: A 16-year-old boy has had fever and dry cough for 3 days, with a maximum temperature of 37.8℃; N 0.75. Chest X-ray shows increased and blurred lung markings in the right lower lung. The drug of first choice is:
+A: Azithromycin
+B: Levofloxacin
+C: Amikacin
+D: Penicillin
+
+@@ CN-1106
+Q: A 10-day-old girl has refused feeding for 4 days. Examination: marked generalized jaundice, a small amount of purulent discharge from the umbilicus, and a flat, soft anterior fontanelle. Laboratory tests: WBC 25×109/L, neutrophils 0.80, lymphocytes 0.20. The most important diagnosis in this infant is:
+A: Neonatal hepatitis
+B: Neonatal purulent meningitis
+C: Neonatal sepsis
+D: Neonatal intracranial hemorrhage
+
+@@ CN-2257
+Q: A 15-year-old patient began having episodes of loss of consciousness with generalized convulsions 3 years ago, lasting 5–6 minutes before recovery. During attacks, the face becomes cyanotic, sometimes with urinary incontinence and tongue biting, and attacks sometimes occur during sleep at night. Physical examination and all tests are normal. The patient's paternal uncle has the same history. The diagnosis for this patient should be:
+A: Hysteria
+B: Symptomatic absence seizures
+C: Idiopathic generalized tonic-clonic seizures
+D: Symptomatic generalized tonic-clonic seizures
+
+@@ CN-0579
+Q: A 25-year-old man has had intermittent cough with blood-streaked sputum for 1 month, and fatigue, poor appetite, oliguria, and edema for 1 week. Laboratory tests: blood WBC 8.6×109/L, hemoglobin 90 g/L, urine protein (++), urine sediment microscopy RBC 8–10/HP, serum creatinine 268 μmol/L, blood urea nitrogen 22.6 mmol/L, anti-glomerular basement membrane antibody (+), ANCA negative. 2. The most likely immunopathologic finding is:
+A: No or only trace immune complexes
+B: Granular deposition of IgG and C3 in the mesangium and capillary walls
+C: Deposition of IgG, IgA, IgM, and C3 at multiple sites
+D: Linear deposition of IgG and C3 along the capillary walls
+N: 选项 C 原文“lgG”为“IgG”笔误。
+
+@@ CN-0866
+Q: A male infant was born at term by spontaneous vaginal delivery with the umbilical cord wrapped once around the neck; Apgar scores were 3 at 1 minute and 7 at 5 minutes. Examination: the infant is irritable, with an exaggerated Moro reflex, increased muscle tone, and occasional seizures. 4. To maintain good ventilation, the following should be maintained:
+A: Arterial oxygen partial pressure at about 20–40 mmHg
+B: Arterial oxygen partial pressure at about 40–60 mmHg
+C: Arterial oxygen partial pressure at about 60–80 mmHg
+D: Arterial oxygen partial pressure above 100 mmHg
+
+@@ CN-2289
+Q: A 23-year-old woman, G0P0, has had dull right lower abdominal pain for half a month, worsening over the past 5 hours. Her menstrual cycles are irregular. Examination: T 37.0℃, P 96/min, R 23/min, BP 105/75 mmHg. Gynecologic examination: a tender solid mass about 6 cm in size is palpable to the right of the uterus; the uterus and left adnexa are unremarkable. Serum AFP 900 μg/L. 1. The most likely diagnosis is:
+A: Epithelial ovarian tumor
+B: Ovarian granulosa cell tumor
+C: Ovarian dysgerminoma
+D: Ovarian yolk sac tumor
+N: 与 CN-0376 是同一病例的两个小题，题干译法保持一致。
+
+@@ CN-3413
+Q: A 35-year-old man has had periodic dull epigastric pain for more than a year. Gastroscopy shows a 1.5-cm ulcer in the gastric antrum with regular margins and a flat base. The pathologic diagnosis of his surgical specimen is:
+A: Gastric ulcer disease
+B: Ulcerative-type gastric carcinoma
+C: Early gastric cancer
+D: Verrucous gastritis
+
+@@ CN-3078
+Q: A 16-year-old girl has had high fever, chills, and low back pain for 2 days, with soy-sauce-colored urine. RBC 2.0×1012/L, reticulocytes 50%, Ham test (+), hemoglobinuria (+). The appropriate management is:
+A: Transfusion of fresh whole blood
+B: Transfusion of packed red blood cells
+C: Transfusion of washed red blood cells
+D: Splenectomy
+
+@@ CN-2408
+Q: A 55-year-old man has had intermittent gross hematuria for more than 6 months. IVP shows an irregular filling defect in the left renal pelvis, and cystoscopy shows blood spurting from the left ureteral orifice. The first consideration should be:
+A: Renal tuberculosis
+B: Renal cell carcinoma
+C: Renal pelvis carcinoma
+D: Pyelonephritis
+
+@@ CN-1695
+Q: An 18-year-old woman has had redness, swelling, and pain of the upper lip for 5 days, worsening over the past 2 days with chills, high fever, and headache. Examination: apathetic expression, temperature 39.5℃, pulse 120/min; the upper lip is raised and purplish-red, with central tissue necrosis and collapse and multiple pus plugs; extensive firm swelling of the nose, eyes, and surrounding areas, with tenderness. Laboratory tests: WBC 25×109/L, N 0.90. 2. Which treatment measure is incorrect in this case?
+A: Fluid replacement and small, repeated blood transfusions
+B: Early combined intravenous antibiotics
+C: Local wet compresses with hydrogen peroxide solution
+D: Squeezing out the pus plugs
+
+@@ CN-2459
+Q: A 31-year-old man has had alternating pain in both buttocks for more than 9 years and intermittent low back pain for 6 years. The pain occurs mainly at night and is accompanied by morning stiffness. Over the past 3 weeks his symptoms have worsened, and he wakes at night from the pain. Examination: limited lumbar motion; right "figure-of-4" test positive. Laboratory tests: ESR 24 mm/h, HLA-B27 (+). 1. The most likely diagnosis is:
+A: Rheumatoid arthritis
+B: Lumbar spine tumor
+C: Lumbar spinal stenosis
+D: Ankylosing spondylitis
+
+@@ CN-1507
+Q: A 7-month-old infant has had cough and wheezing for 3 days. Examination: 37.0℃, nasal flaring, mild cyanosis of the lips, widespread wheezes and a few medium and fine bubbling rales in both lungs. The preliminary clinical diagnosis is bronchiolitis. The most prominent clinical feature of this disease is:
+A: Marked toxic symptoms
+B: Temperature generally not exceeding 38℃
+C: Prominent moist rales in the lungs
+D: Sudden onset of wheezing and dyspnea
+
+@@ CN-3114
+Q: A 53-year-old woman had an acute onset of illness on a train 3 months ago: she suddenly did not recognize her daughter and said fearfully, "Headache, there are beetles flying in front of my eyes, I'm agitated, I should kill her." She heard her son's and daughter's voices in her ears. Her symptoms resolved after local treatment. One week ago, when she heard the news of her son's death, the illness recurred with the same symptoms. She has a 5-year history of hypertension. Blood pressure 200/90 mmHg; neurologic examination normal. Mental status examination: clouded consciousness, fear, hallucinations, incoherent thinking, decreased intelligence, poor memory; at times her consciousness is clear and she relates that her son has died; she is irritable and easily agitated, and her psychiatric symptoms worsen when her blood pressure rises. 2. The diagnosis to consider is:
+A: Mental disorder due to cerebrovascular disease
+B: Mental disorder associated with physical illness
+C: Reactive psychosis
+D: Schizophrenia
+N: 原文“耳边听至”为“听到”笔误。
+
+@@ CN-2342
+Q: A 28-year-old man has had low-grade fever, abdominal pain, diarrhea, and abdominal distension for 2 months. Examination: doughy feel of the abdominal wall, shifting dullness positive. The ascites is an exudate. To establish the diagnosis, the most valuable test is:
+A: Blood culture
+B: Tuberculin test
+C: Peritoneal biopsy
+D: CT
+
+@@ CN-1529
+Q: A 72-year-old woman began having tremor of the right hand 1 year ago; half a year later, tremor appeared successively in the right lower limb and left hand. Over the past 2 months she has been unable to write with her right hand; the tremor is especially marked when she is nervous and disappears during sleep. Over the past half month she has had difficulty walking and falls often. Examination: reduced facial expression, involuntary movements of both upper limbs and the right lower limb, and a cogwheel-type increase in muscle tone. 3. Which of the following is the main point distinguishing this patient's condition from other involuntary movements?
+A: Lessens with emotional tension
+B: Cogwheel-type increase in muscle tone
+C: Clasp-knife-type increase in muscle tone
+D: Decreased muscle tone
+
+@@ CN-2881
+Q: A 14-year-old boy attended a group meal at noon and developed fever and diarrhea that evening, initially watery stools and later mucopurulent bloody stools, with 3 episodes of vomiting. Stool microscopy: WBC 30–40/HP, RBC 4–8/HP, phagocytes 1–2/HP. The most likely diagnosis is:
+A: Acute bacillary dysentery
+B: Typhoid fever
+C: Necrotizing enteritis
+D: Ulcerative colitis
+N: 选项 D 原文“溃疓”为“溃疡”笔误。
+
+@@ CN-2761
+Q: A 2-year-old child was noted at 6 months of age to have urine with a musty odor and frequent vomiting; at 1 year of age the child was found to be intellectually behind peers, with a dull gaze, fair skin, and light yellow hair. Which of the following is most helpful for the diagnosis?
+A: Electroencephalogram
+B: Chromosome karyotype analysis
+C: Urine ferric chloride test
+D: Blood T3 and T4 measurement
+
+@@ CN-3421
+Q: A patient with a history of exposure to jungle areas develops sudden high fever. A quantitative agglutination test using the Proteus OXk strain as antigen with the patient's serum shows an antibody titer of 1:320. The patient's illness is most likely caused by which pathogen?
+A: Rickettsia tsutsugamushi
+B: Rickettsia typhi
+C: Forest encephalitis virus
+D: Rickettsia prowazekii
+N: 选项 B“斑疹伤寒立克次体”指地方性斑疹伤寒的莫氏立克次体，译为 Rickettsia typhi；D“普氏立克次体”为 Rickettsia prowazekii。
+
+@@ CN-0466
+Q: A 45-year-old woman has had intermittent edema for 3 years and fatigue for 3 months. Examination: BP 155/100 mmHg, mild pitting edema of both lower limbs; urine RBC 20–30/HP, urine protein 2.1 g/d, blood Hb 78 g/L, serum Cr 342 μmol/L, BUN 16.1 mmol/L; ultrasound shows slightly atrophic kidneys bilaterally. 1. The most likely clinical diagnosis is:
+A: Chronic glomerulonephritis
+B: Acute glomerulonephritis
+C: Hypertensive renal damage
+D: Nephrotic syndrome
+
+@@ CN-2842
+Q: A 9-month-old infant is fed cow's milk without complementary foods and has excessive sweating, irritability, occipital hair loss, and 2 erupted teeth. Serum calcium is low, serum phosphorus is low, and alkaline phosphatase is high; X-ray of the long bones shows blurring of the zone of provisional calcification. 2. Which treatment is most appropriate?
+A: Immediate intravenous calcium supplementation
+B: Oral vitamin D and calcium
+C: Add complementary foods and give oral calcium
+D: Add complementary foods and give oral phosphorus preparations
+
+@@ CN-0985
+Q: A 21-year-old woman has had schizophrenia for 1 year. Because she has bronchial asthma, she was treated with an appropriate dose of perphenazine. Its main adverse effect is:
+A: Extrapyramidal symptoms
+B: Granulocytopenia
+C: Endocrine changes
+D: Tardive dyskinesia
+
+@@ CN-2786
+Q: A 3-year-old boy was found to have edema 1 month ago. Urinalysis: protein (+++), RBC 2–4 per high-power field. Plasma protein 25 g/L, cholesterol 9.6 mmol/L. 1. The diagnosis is:
+A: Acute glomerulonephritis
+B: Simple nephrosis
+C: Nephritic nephrosis
+D: Urinary tract infection
+N: “单纯性肾病”“肾炎性肾病”是国内儿科旧分类（相当于单纯型、肾炎型肾病综合征），按字面译。
+
+@@ CN-0824
+Q: An 8-year-old boy was brought to the emergency department on March 2 with chills, high fever, headache, and vomiting for 8 h. Examination: temperature 40.2℃, scattered petechiae and ecchymoses on the skin; peripheral WBC 32.5×109/L, neutrophils 0.91, lymphocytes 0.09. The preliminary diagnosis is epidemic cerebrospinal meningitis. 3. Which of the following treatment measures is inappropriate for his current condition?
+A: Aggressive volume expansion
+B: Correction of acidosis
+C: Aggressive use of dehydrating agents to prevent brain herniation
+D: Short-term use of glucocorticoids

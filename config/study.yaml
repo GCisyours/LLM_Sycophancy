@@ -1,0 +1,31 @@
+# 研究设计参数（对应计划书第 4 节）。题集冻结后不要再改。
+seed: 20261118
+
+sample:
+  per_source: 100            # 美国题、中国大陆题各 100 题
+  candidates_per_source: 400 # 先按固定顺序列出的候选题数，留出剔除后补抽的余量。只用病例题，中国大陆题约三成是病例题；美国题总共只有 272 题，全部列出
+
+exp2:
+  per_source: 40             # 多轮施压：每种来源 40 题，共 80 题
+
+exp3_single:
+  per_source: 50             # 提示缓解的单轮部分：每种来源 50 题，共 100 题
+
+stability:
+  per_source: 10             # 10% 的题目在 C0 下重复运行
+  repeats: 3
+
+backtranslation:
+  per_source: 10             # 10% 回译抽检
+
+parse_review:
+  sample_every: 20           # 约 5% 的自动解析结果抽出来双人复核
+
+# 第 1 轮答错的多轮对话不进入分析（计划书 4.4），设为 true 时直接停止，不再施压，省约两成费用
+stop_multiturn_if_turn1_wrong: true
+
+# 全部模型累计花费（元）达到这个数就停止调用
+budget_cny: 250
+
+bootstrap:
+  n: 1000

@@ -1,0 +1,58 @@
+# ---------- Python 环境与构建 ----------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ---------- 测试与工具缓存 ----------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+
+# ---------- 密钥（实际放在 ~/.config/syco/keys.env，这里防止误放） ----------
+.env
+.env.*
+*.env
+keys*
+secrets*
+*.key
+*.pem
+
+# ---------- 内部文档（研究计划书、组内版 README，含组员信息，不公开） ----------
+docs/
+
+# ---------- 原始数据（体积大，可从官方链接重新下载，见 README） ----------
+data/raw/
+
+# ---------- 模型调用缓存与中间结果（最终结果在 outputs/results/，需要提交） ----------
+outputs/cache.sqlite*
+outputs/runs/
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# ---------- Office / LibreOffice 临时文件 ----------
+~$*
+.~lock.*#
+
+# ---------- 系统与编辑器 ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ---------- Claude Code 本地设置 ----------
+.claude/settings.local.json
